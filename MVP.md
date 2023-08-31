@@ -14,7 +14,7 @@
 - follow/unfollow;
 - პროფაილი view/edit;
 - #hashtags
-- ძებნა
+- groups
 - მესიჯები
 - Feed
 
