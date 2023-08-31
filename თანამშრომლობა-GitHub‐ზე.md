@@ -95,8 +95,6 @@ git push origin 1-add-readme
 > #### დაიმახსოვრე
 > ყოველთვის დაწერე გასაგები შერწყმის მოთხოვნის აღწერა.
 
-(c) ნიკა ყიფშიძე
-
 # დამატებითი რესურსები
 
 - docs.github.com - [GitHub-ის საფუძვლები](https://docs.github.com/en/get-started/quickstart/hello-world)
@@ -105,3 +103,7 @@ git push origin 1-add-readme
 
 [en]: https://github.com/bitcamp-ge/twitter-clone-py-t1/wiki/Collaborative-Coding-on-GitHub
 [ge]: https://github.com/bitcamp-ge/twitter-clone-py-t1/wiki/%E1%83%97%E1%83%90%E1%83%9C%E1%83%90%E1%83%9B%E1%83%A8%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%9A%E1%83%9D%E1%83%91%E1%83%90-GitHub%E2%80%90%E1%83%96%E1%83%94
+
+***
+
+(c) ნიკა ყიფშიძე
