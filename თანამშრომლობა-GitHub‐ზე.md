@@ -95,6 +95,8 @@ git push origin 1-add-readme
 > #### დაიმახსოვრე
 > ყოველთვის დაწერე გასაგები შერწყმის მოთხოვნის აღწერა.
 
+(c) ნიკა ყიფშიძე
+
 # დამატებითი რესურსები
 
 - docs.github.com - [GitHub-ის საფუძვლები](https://docs.github.com/en/get-started/quickstart/hello-world)
