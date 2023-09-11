@@ -11,10 +11,10 @@
 git clone <რეპოზიტორიის ლინკი>
 ```
 
-ჩვენ შემთხვევაში *რეპოზიტორიის ლინკი* იქნება `https://github.com/bitcamp-group-2/twitter-clone-py-t2` ანუ ბრძანება გამოიყურება ასე:
+ჩვენ შემთხვევაში *რეპოზიტორიის ლინკი* იქნება `https://github.com/bitcamp-python-projects/twitter-clone-py-t2` ანუ ბრძანება გამოიყურება ასე:
 
 ```bash
-git clone https://github.com/bitcamp-group-2/twitter-clone-py-t2
+git clone https://github.com/bitcamp-python-projects/twitter-clone-py-t2
 ```
 
 > #### დაიმახსოვრე
